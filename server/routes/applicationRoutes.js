@@ -1,0 +1,14 @@
+const r = require("express").Router();
+const c = require("../controllers/applicationController");
+const auth = require("../middleware/authMiddleware");
+const role = require("../middleware/roleMiddleware");
+const validate = require("../validators/applicationValidator");
+r.post("/:jobId", auth, role("candidate"), validate, c.apply);
+r.get("/my", auth, role("candidate"), c.mine);
+r.get("/saved", auth, role("candidate"), c.saved);
+r.post("/saved/:jobId", auth, role("candidate"), c.saveJob);
+r.delete("/saved/:jobId", auth, role("candidate"), c.unsave);
+r.get("/:id", auth, c.get);
+r.patch("/:id/withdraw", auth, role("candidate"), c.withdraw);
+r.patch("/:id/status", auth, role("recruiter", "admin"), c.status);
+module.exports = r;
