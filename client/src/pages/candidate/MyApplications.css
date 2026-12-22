@@ -1,0 +1,160 @@
+
+.my-applications {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f7f8fc;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.applications-heading {
+  margin-bottom: 28px;
+}
+
+.applications-eyebrow {
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.applications-heading h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.applications-heading > p:last-child {
+  color: #64748b;
+}
+
+.application-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.summary-card span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.summary-card h2 {
+  font-size: 27px;
+  margin-top: 12px;
+}
+
+.applications-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.applications-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.applications-title h2 {
+  font-size: 19px;
+}
+
+.applications-title span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.applications-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.applications-table th {
+  padding: 15px 12px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.applications-table td {
+  padding: 18px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.job-role {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.application-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.application-badge.under-review {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.application-badge.shortlisted {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.application-badge.interview {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.application-badge.rejected {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 900px) {
+  .application-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .my-applications {
+    padding: 20px;
+  }
+
+  .application-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .applications-table-section {
+    padding: 15px;
+  }
+
+  .applications-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,314 @@
+
+.candidate-dashboard {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f7fc;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-eyebrow,
+.section-label {
+  color: #6558e8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.dashboard-header h1 {
+  font-size: 30px;
+  margin: 0 0 10px;
+}
+
+.dashboard-subtitle {
+  color: #778198;
+  margin: 0;
+  font-size: 14px;
+}
+
+.dashboard-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #6558e8;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.profile-progress {
+  background: linear-gradient(120deg, #6558e8, #8778f5);
+  color: white;
+  padding: 28px 35px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px #6558e82b;
+}
+
+.profile-progress .section-label {
+  color: #e1ddff;
+}
+
+.profile-progress h2 {
+  font-size: 23px;
+  margin: 8px 0;
+}
+
+.profile-progress p {
+  color: #eeecff;
+  font-size: 14px;
+}
+
+.dashboard-primary-btn {
+  margin-top: 12px;
+  background: white;
+  color: #6558e8;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.progress-circle {
+  width: 105px;
+  height: 105px;
+  border: 7px solid #c4bcff;
+  border-top-color: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-circle strong {
+  font-size: 24px;
+}
+
+.progress-circle span {
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 3px 15px #1720330a;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+}
+
+.stat-icon.blue {
+  background: #e8efff;
+}
+
+.stat-icon.green {
+  background: #e4f8ed;
+}
+
+.stat-icon.purple {
+  background: #f0eaff;
+}
+
+.stat-icon.orange {
+  background: #fff0df;
+}
+
+.stat-card p {
+  margin: 0 0 7px;
+  color: #7d879a;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.applications-section {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 15px #1720330a;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.dashboard-text-btn {
+  background: none;
+  border: none;
+  color: #6558e8;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.application-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.company-avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: #eeeaff;
+  color: #6558e8;
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.application-info {
+  flex: 1;
+}
+
+.application-info h3 {
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.application-info p,
+.application-date {
+  color: #8992a3;
+  font-size: 12px;
+  margin: 0;
+}
+
+.application-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.under-review {
+  background: #fff4dc;
+  color: #b47a10;
+}
+
+.shortlisted {
+  background: #e4f8ed;
+  color: #21945a;
+}
+
+.interview {
+  background: #eeeaff;
+  color: #6558e8;
+}
+
+.dashboard-tip {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background: #fff9e9;
+  border: 1px solid #f5e7bd;
+  border-radius: 13px;
+  padding: 18px;
+  margin-top: 22px;
+}
+
+.dashboard-tip > span {
+  font-size: 25px;
+}
+
+.dashboard-tip h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.dashboard-tip p {
+  margin: 0;
+  color: #817653;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .candidate-dashboard {
+    padding: 18px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .profile-progress {
+    padding: 20px;
+  }
+
+  .progress-circle {
+    width: 75px;
+    height: 75px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 13px;
+    gap: 8px;
+  }
+
+  .application-card {
+    flex-wrap: wrap;
+  }
+
+  .application-date {
+    margin-left: 55px;
+  }
+}

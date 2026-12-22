@@ -1,0 +1,136 @@
+
+.edit-profile {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f7f8fc;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.edit-heading {
+  margin-bottom: 28px;
+}
+
+.edit-eyebrow {
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.edit-heading h1 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.edit-heading p:last-child {
+  color: #64748b;
+}
+
+.edit-profile-form {
+  max-width: 1000px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.edit-form-section {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.edit-form-section h2 {
+  font-size: 19px;
+  margin-bottom: 22px;
+}
+
+.edit-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.edit-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-form-grid input,
+.edit-form-grid select,
+.edit-form-grid textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.edit-form-grid input:focus,
+.edit-form-grid select:focus,
+.edit-form-grid textarea:focus {
+  border-color: #6366f1;
+}
+
+.edit-form-grid textarea {
+  resize: vertical;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.edit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-btn,
+.save-btn {
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: white;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+}
+
+.save-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+}
+
+.save-btn:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 600px) {
+  .edit-profile {
+    padding: 20px;
+  }
+
+  .edit-profile-form {
+    padding: 20px;
+  }
+
+  .edit-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+}
