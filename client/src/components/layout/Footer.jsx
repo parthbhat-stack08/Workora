@@ -11,12 +11,12 @@ const Footer = () => {
 
           <div className="md:col-span-2">
             <Link to="/" className="text-3xl font-extrabold text-white">
-              Hire<span className="text-blue-500">Hub.</span>
+              Work<span className="text-blue-500">ora.</span>
             </Link>
 
             <p className="mt-5 max-w-md text-sm leading-7 text-slate-400">
               Connecting talented people with meaningful opportunities.
-              Discover jobs, explore companies and build your future with HireHub.
+              Discover jobs, explore companies and build your future with Workora.
             </p>
           </div>
 
@@ -47,7 +47,7 @@ const Footer = () => {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} HireHub. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Workora. All rights reserved.</p>
           <p>Built to connect talent with opportunity.</p>
         </div>
 
